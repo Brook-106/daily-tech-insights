@@ -3,8 +3,8 @@ Automated repository tracking daily developer quotes and tech inspiration.
 
 ## 💬 Today's Inspiration
 <!-- START_QUOTE -->
-> "Be like a tree and let the dead leaves drop."  
-> — **Rumi**
+> "All wars signify the failure of conflict resolution mechanisms, and they need post-war rebuilding of faith, trust and confidence."  
+> — **Abdul Kalam**
 <!-- END_QUOTE -->
 
 ## 🛠️ Tech Stack
