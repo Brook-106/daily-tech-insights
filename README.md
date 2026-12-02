@@ -3,8 +3,8 @@ Automated repository tracking daily developer quotes and tech inspiration.
 
 ## 💬 Today's Inspiration
 <!-- START_QUOTE -->
-> "When I Started Counting My Blessings, My Whole Life Turned Around."  
-> — **Willie Nelson**
+> "But Men Are Men; The Best Sometimes Forget."  
+> — **William Shakespeare**
 <!-- END_QUOTE -->
 
 ## 🛠️ Tech Stack
