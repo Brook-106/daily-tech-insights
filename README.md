@@ -3,8 +3,8 @@ Automated repository tracking daily developer quotes and tech inspiration.
 
 ## 💬 Today's Inspiration
 <!-- START_QUOTE -->
-> "India has to be transformed into a developed nation, a prosperous nation and a healthy nation, with a value system."  
-> — **Abdul Kalam**
+> "I Have Held Many Things In My Hands, And I Have Lost Them All; But Whatever I Have Placed In God'S Hands, That I Still Possess."  
+> — **Martin Luther**
 <!-- END_QUOTE -->
 
 ## 🛠️ Tech Stack
