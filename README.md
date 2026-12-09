@@ -3,8 +3,8 @@ Automated repository tracking daily developer quotes and tech inspiration.
 
 ## 💬 Today's Inspiration
 <!-- START_QUOTE -->
-> "It's the repetition of affirmations that leads to belief. And once that belief becomes a deep conviction, things begin to happen."  
-> — **Muhammad Ali**
+> "Getting Over A Painful Experience Is Much Like Crossing Monkey Bars. You Have To Let Go At Some Point In Order To Move Forward."  
+> — **C. S. Lewis**
 <!-- END_QUOTE -->
 
 ## 🛠️ Tech Stack
