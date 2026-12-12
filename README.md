@@ -3,8 +3,8 @@ Automated repository tracking daily developer quotes and tech inspiration.
 
 ## 💬 Today's Inspiration
 <!-- START_QUOTE -->
-> "Courage Is What It Takes To Stand Up And Speak; Courage Is Also What It Takes To Sit Down And Listen."  
-> — **Winston Churchill**
+> "Whoever listens to slander is himself a slanderer."  
+> — **Muhammad Ali**
 <!-- END_QUOTE -->
 
 ## 🛠️ Tech Stack
