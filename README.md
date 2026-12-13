@@ -3,8 +3,8 @@ Automated repository tracking daily developer quotes and tech inspiration.
 
 ## 💬 Today's Inspiration
 <!-- START_QUOTE -->
-> "Whoever listens to slander is himself a slanderer."  
-> — **Muhammad Ali**
+> "No One Changes The World Who Isn'T Obsessed."  
+> — **Billie Jean King**
 <!-- END_QUOTE -->
 
 ## 🛠️ Tech Stack
