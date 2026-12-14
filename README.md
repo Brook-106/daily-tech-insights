@@ -3,8 +3,8 @@ Automated repository tracking daily developer quotes and tech inspiration.
 
 ## 💬 Today's Inspiration
 <!-- START_QUOTE -->
-> "No One Changes The World Who Isn'T Obsessed."  
-> — **Billie Jean King**
+> "We Shall Draw From The Heart Of Suffering Itself The Means Of Inspiration And Survival."  
+> — **Winston Churchill**
 <!-- END_QUOTE -->
 
 ## 🛠️ Tech Stack
