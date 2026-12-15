@@ -3,8 +3,8 @@ Automated repository tracking daily developer quotes and tech inspiration.
 
 ## 💬 Today's Inspiration
 <!-- START_QUOTE -->
-> "We Shall Draw From The Heart Of Suffering Itself The Means Of Inspiration And Survival."  
-> — **Winston Churchill**
+> "It'S Better To Be A Lion For A Day Than A Sheep All Your Life."  
+> — **Elizabeth Kenny**
 <!-- END_QUOTE -->
 
 ## 🛠️ Tech Stack
