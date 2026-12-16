@@ -3,8 +3,8 @@ Automated repository tracking daily developer quotes and tech inspiration.
 
 ## 💬 Today's Inspiration
 <!-- START_QUOTE -->
-> "It'S Better To Be A Lion For A Day Than A Sheep All Your Life."  
-> — **Elizabeth Kenny**
+> "Pride in the case of a rich man is bad, but pride in the case of a poor man is worse."  
+> — **Abu Bakr (R.A)**
 <!-- END_QUOTE -->
 
 ## 🛠️ Tech Stack
