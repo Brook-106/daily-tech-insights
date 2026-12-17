@@ -3,8 +3,8 @@ Automated repository tracking daily developer quotes and tech inspiration.
 
 ## 💬 Today's Inspiration
 <!-- START_QUOTE -->
-> "Pride in the case of a rich man is bad, but pride in the case of a poor man is worse."  
-> — **Abu Bakr (R.A)**
+> "Getting Over A Painful Experience Is Much Like Crossing Monkey Bars. You Have To Let Go At Some Point In Order To Move Forward."  
+> — **C. S. Lewis**
 <!-- END_QUOTE -->
 
 ## 🛠️ Tech Stack
