@@ -3,8 +3,8 @@ Automated repository tracking daily developer quotes and tech inspiration.
 
 ## 💬 Today's Inspiration
 <!-- START_QUOTE -->
-> "Whatever happens, just keep smiling and lose yourself in Love."  
-> — **Rumi**
+> "Let Me Alone, And Go In Search Of Someone Else."  
+> — **Ali Ibn Abi Talib**
 <!-- END_QUOTE -->
 
 ## 🛠️ Tech Stack
