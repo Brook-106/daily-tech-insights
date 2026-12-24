@@ -3,8 +3,8 @@ Automated repository tracking daily developer quotes and tech inspiration.
 
 ## 💬 Today's Inspiration
 <!-- START_QUOTE -->
-> "To maintain nice relation with the people is half of intelligence, nice questioning is half of knowledge, and nice domestic arrangements is half of the management of livelihood."  
-> — **Ali ibn Abi Talib (R.A)**
+> "Ability Will Never Catch Up With The Demand For It."  
+> — **Confucius**
 <!-- END_QUOTE -->
 
 ## 🛠️ Tech Stack
