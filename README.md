@@ -3,8 +3,8 @@ Automated repository tracking daily developer quotes and tech inspiration.
 
 ## 💬 Today's Inspiration
 <!-- START_QUOTE -->
-> "Ability Will Never Catch Up With The Demand For It."  
-> — **Confucius**
+> "There is no goodness in people who don't give advice, and there is no goodness in people who don't like to be advised."  
+> — **Umar ibn Al-Khattāb (R.A)**
 <!-- END_QUOTE -->
 
 ## 🛠️ Tech Stack
