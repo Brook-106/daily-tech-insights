@@ -3,8 +3,8 @@ Automated repository tracking daily developer quotes and tech inspiration.
 
 ## 💬 Today's Inspiration
 <!-- START_QUOTE -->
-> "There is no goodness in people who don't give advice, and there is no goodness in people who don't like to be advised."  
-> — **Umar ibn Al-Khattāb (R.A)**
+> "Nothing hurts a good soul and kind heart more than to live amongst people who can't understand it."  
+> — **Ali ibn Abi Talib (R.A)**
 <!-- END_QUOTE -->
 
 ## 🛠️ Tech Stack
