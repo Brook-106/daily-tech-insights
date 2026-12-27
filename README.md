@@ -3,8 +3,8 @@ Automated repository tracking daily developer quotes and tech inspiration.
 
 ## 💬 Today's Inspiration
 <!-- START_QUOTE -->
-> "Nothing hurts a good soul and kind heart more than to live amongst people who can't understand it."  
-> — **Ali ibn Abi Talib (R.A)**
+> "Money Demands That You Sell, Not Your Weakness To Men'S Stupidity, But Your Talent To Their Reason."  
+> — **Ayn Rand**
 <!-- END_QUOTE -->
 
 ## 🛠️ Tech Stack
