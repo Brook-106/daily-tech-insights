@@ -3,8 +3,8 @@ Automated repository tracking daily developer quotes and tech inspiration.
 
 ## 💬 Today's Inspiration
 <!-- START_QUOTE -->
-> "Money Demands That You Sell, Not Your Weakness To Men'S Stupidity, But Your Talent To Their Reason."  
-> — **Ayn Rand**
+> "Time Stays Long Enough For Anyone Who Will Use It."  
+> — **Leonardo Da Vinci**
 <!-- END_QUOTE -->
 
 ## 🛠️ Tech Stack
