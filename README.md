@@ -3,8 +3,8 @@ Automated repository tracking daily developer quotes and tech inspiration.
 
 ## 💬 Today's Inspiration
 <!-- START_QUOTE -->
-> "Time Stays Long Enough For Anyone Who Will Use It."  
-> — **Leonardo Da Vinci**
+> "As He Was Valiant, I Honour Him. But As He Was Ambitious, I Slew Him."  
+> — **William Shakespeare**
 <!-- END_QUOTE -->
 
 ## 🛠️ Tech Stack
