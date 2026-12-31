@@ -3,8 +3,8 @@ Automated repository tracking daily developer quotes and tech inspiration.
 
 ## 💬 Today's Inspiration
 <!-- START_QUOTE -->
-> "Rest but never quit. Even the sun has a sinking spell each evening. But it always rises the next morning. At sunrise, every soul is born again."  
-> — **Muhammad Ali**
+> "Joy In Looking And Comprehending Is Nature'S Most Beautiful Gift."  
+> — **Albert Einstein**
 <!-- END_QUOTE -->
 
 ## 🛠️ Tech Stack
