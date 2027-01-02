@@ -3,8 +3,8 @@ Automated repository tracking daily developer quotes and tech inspiration.
 
 ## 💬 Today's Inspiration
 <!-- START_QUOTE -->
-> "No One Would Choose A Friendless Existence On Condition Of Having All The Other Things In The World."  
-> — **Aristotle**
+> "The minute I heard my first love story, I started looking for you."  
+> — **Rumi**
 <!-- END_QUOTE -->
 
 ## 🛠️ Tech Stack
